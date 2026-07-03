@@ -1,0 +1,108 @@
+[
+  {
+    "id": "samsung-a55",
+    "name": "Samsung Galaxy A55 5G",
+    "category": "Phone",
+    "brand": "Samsung",
+    "price": 499,
+    "rating": 4.6,
+    "ramGB": 8,
+    "storageGB": 128,
+    "camera": {
+      "rearMP": 50,
+      "hasOIS": true,
+      "frontMP": 32
+    },
+    "batteryMAh": 5000,
+    "display": {
+      "type": "AMOLED",
+      "refreshHz": 120
+    },
+    "highlights": ["excellent-camera", "120hz", "battery"]
+  },
+  {
+    "id": "nothing-2a",
+    "name": "Nothing Phone (2a)",
+    "category": "Phone",
+    "brand": "Nothing",
+    "price": 399,
+    "rating": 4.5,
+    "ramGB": 8,
+    "storageGB": 128,
+    "camera": {
+      "rearMP": 50,
+      "hasOIS": true,
+      "frontMP": 32
+    },
+    "batteryMAh": 5000,
+    "display": {
+      "type": "OLED",
+      "refreshHz": 120
+    },
+    "highlights": ["camera", "smooth-ui", "120hz", "battery"]
+  },
+  {
+    "id": "poco-x6-pro",
+    "name": "Poco X6 Pro 5G",
+    "category": "Phone",
+    "brand": "POCO",
+    "price": 499,
+    "rating": 4.4,
+    "ramGB": 12,
+    "storageGB": 256,
+    "camera": {
+      "rearMP": 64,
+      "hasOIS": false,
+      "frontMP": 16
+    },
+    "batteryMAh": 5000,
+    "display": {
+      "type": "AMOLED",
+      "refreshHz": 120
+    },
+    "highlights": ["gaming-performance", "120hz", "value"]
+  },
+  {
+    "id": "redmi-note-13-pro",
+    "name": "Redmi Note 13 Pro+",
+    "category": "Phone",
+    "brand": "Xiaomi",
+    "price": 499,
+    "rating": 4.5,
+    "ramGB": 8,
+    "storageGB": 256,
+    "camera": {
+      "rearMP": 200,
+      "hasOIS": true,
+      "frontMP": 16
+    },
+    "batteryMAh": 5100,
+    "display": {
+      "type": "AMOLED",
+      "refreshHz": 120
+    },
+    "highlights": ["excellent-camera", "120hz", "battery"]
+  },
+  {
+    "id": "iphone-14",
+    "name": "iPhone 14",
+    "category": "Phone",
+    "brand": "Apple",
+    "price": 599,
+    "rating": 4.7,
+    "ramGB": 6,
+    "storageGB": 128,
+    "camera": {
+      "rearMP": 12,
+      "hasOIS": true,
+      "frontMP": 12
+    },
+    "batteryMAh": 3279,
+    "display": {
+      "type": "OLED",
+      "refreshHz": 60
+    },
+    "highlights": ["great-camera", "video"]
+  }
+]
+
